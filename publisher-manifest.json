@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "d7588586430e52991ddf24e3",
+  "owner": "kcmsskxse",
+  "repo": "page-459508e1637e6f72c9630c03",
+  "title": "色色小站(Ayanami)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "459508e1637e6f72c9630c03",
+      "a": "色色小站(Ayanami)",
+      "b": "2027官方最新地址导航",
+      "entity": "色色小站(Ayanami)",
+      "brand": "色色小站(Ayanami)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "8bede17674fb83db6d7f2baadd3c127930d9a57613ff2e30efcb7cafa489d8ed",
+      "content": {
+        "primary_entity": "色色小站(Ayanami)",
+        "keyword1": "色色小站(Ayanami)",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择客户端，订阅导入后即可开始使用。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "选好套餐，导入订阅，即刻让海外网络访问更顺畅。",
+          "AI_CLOSING_TITLE": "开始使用色色小站",
+          "AI_DESCRIPTION": "，色色小站(Ayanami)提供从基础版到团队版的多档套餐，月付最低 ¥15，年付更划算。旗舰版支持 5 台设备、300GB 流量与 IPLC 游戏加速，团队版可满足 20 台设备与千兆流量需求，适合不同规模的用户。",
+          "AI_FEATURES_INTRO": "围绕套餐选择、设备需求与订阅周期，帮你快速匹配适合的版本。",
+          "AI_FEATURES_TITLE": "套餐与设备要点",
+          "AI_FEATURE_TEXT_1": "按每月流量与在线设备数选择版本，避免超量降速。",
+          "AI_FEATURE_TEXT_2": "旗舰版与团队版解锁 IPLC 专线及高带宽节点。",
+          "AI_FEATURE_TEXT_3": "年付方案比月付节省两个月费用，适合长期使用。",
+          "AI_FEATURE_TITLE_1": "按需选套餐",
+          "AI_FEATURE_TITLE_2": "设备与线路",
+          "AI_FEATURE_TITLE_3": "订阅周期",
+          "AI_GUIDE_INTRO": "三步完成从选购到订阅配置的流程。",
+          "AI_GUIDE_TITLE": "使用流程",
+          "AI_HERO_INTRO": "色色小站(Ayanami)提供多档海外加速套餐，覆盖流媒体解锁、游戏加速与办公访问。基础版适合个人轻量使用，旗舰版平衡流量与设备数，团队版满足多设备高带宽需求。按年付可节省两个月费用，选择版本后参照客户端文档配置订阅即可。",
+          "AI_HERO_SUBTITLE": "多档加速套餐按需选",
+          "AI_HIGHLIGHT_1": "基础版 ¥15/月，100GB 流量",
+          "AI_HIGHLIGHT_2": "旗舰版 IPLC 专线游戏优化",
+          "AI_HIGHLIGHT_3": "团队版 20 台设备 1000GB",
+          "AI_PLANS_INTRO": "基础版适合个人轻量使用，旗舰版平衡流量与设备数，团队版满足多设备高带宽需求。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据每月流量和在线设备数，从基础版、旗舰版或团队版中选择适合的套餐。",
+          "AI_STEP_TEXT_2": "查看所选套餐支持的设备数量与线路类型，确认是否满足流媒体或游戏加速需求。",
+          "AI_STEP_TEXT_3": "按客户端文档导入订阅链接，完成配置后即可连接使用。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "色色小站加速套餐",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "套餐流量用完后怎么办？",
+          "AI_FAQ_ANSWER_1": "基础版每月100GB、旗舰版300GB、团队版1000GB流量。当月用尽后可等待下月重置，或升级至更高档位获取更多流量。",
+          "AI_FAQ_QUESTION_2": "支持哪些设备同时在线？",
+          "AI_FAQ_ANSWER_2": "基础版支持3台设备，旗舰版5台，团队版20台。可在手机、电脑、平板等多种终端上使用，超出数量需升级套餐。",
+          "AI_FAQ_QUESTION_3": "如何导入订阅到客户端？",
+          "AI_FAQ_ANSWER_3": "根据设备类型选择合适的客户端，参照对应客户端文档中的订阅导入步骤进行操作，通常复制订阅链接后粘贴即可完成配置。",
+          "AI_FAQ_QUESTION_4": "按年付费有什么优惠？",
+          "AI_FAQ_ANSWER_4": "按年付费比按月付费更划算：基础版¥150/年，旗舰版¥350/年，团队版¥850/年。相当于每月仅需¥12.5起。",
+          "AI_FAQ_QUESTION_5": "团队版适合哪些用户？",
+          "AI_FAQ_ANSWER_5": "团队版提供1000GB月流量与20台设备支持，适合小型团队、工作室或有企业定制路由需求的用户，并配备专属客户经理。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "ejhjhl.cn",
+    "host": "ejhjhl.cn"
+  },
+  "file_hashes": {
+    "index.html": "ac7afa5a4b27e281d5c700628da2a18f33ea7e03fa20bb4a1d37f5b1350bb350",
+    "sitemap.xml": "6a249d805202fa3722b2a1bf217dedcef66c29d09023c26bbb0309763eddd439",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "09d25d4702d18e91b147aa653b278ead9c7a9d7d3c8140c8c70a2408ecbe3a1e",
+    "robots.txt": "9f03c74383b111aee5b3407f1847980870b53bc0f81b22b3491b30e872b7fa9c",
+    "f9742d27dc09a832df0781c69f85b086.txt": "c326941498cf4ffc89634dab306e3b50449b4c5596a57699633a6407a5247649"
+  },
+  "revision": "64dcffc82753f1cf473667e4752ed6d7914d03a507bd9541ec9db369ef9a925b"
+}
